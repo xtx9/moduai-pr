@@ -1,5 +1,37 @@
 # 요청 기록 — moduai-pr
 
+## 2026-11-30 — intro 문서 전체 검토 요청
+
+사용자 요청(요약):
+> `https://moduai-pr.smartflex.org/docs.html#intro/01-overview` 및 `#intro/` 하위 전체를 검토해 달라. 원본은 `public/content/intro/`다.
+
+**처리 요약**:
+- `public/content/intro/` 13개 문서 전체 검토(읽기 전용). 콘텐츠 수정 없음.
+- 발견: 번호 체계 어긋남(overview의 "11. 비전" 링크 vs 실제 03-vision), 02-architecture만 메타주석 형식 상이, 12-issues-improvements 빈 스캐폴드, 1R 사업계획서 확정 내용(6단계 기간·수익원)의 사이트 미반영.
+- 수정은 사용자 승인 후 별도 작업으로 진행 예정.
+
+**처리 상태**: ✅ 완료(검토·보고, 코드 변경 없음)
+**완료 일시**: 2026-11-30 06:25:00 UTC (KST 2026-11-30 15:25)
+**관련 로그**: `docs/askLogs/ask-20261130062300.md`
+
+---
+
+## 2026-11-29 — GitHub Pages 로컬 미리보기(server 필요 여부) 문의
+
+사용자 질문:
+> 깃헙 페이지인데 현제 로컬에서 보이게 하려면 서버로 띄워야 하는거야?
+
+**답변 요약**:
+- `docs.html`이 `fetch()`로 `navigation.json`과 마크다운을 읽으므로 `file://` 직접 열기는 CORS로 차단된다.
+- 로컬 정적 서버를 띄우고 `public/`을 루트로 서빙하면 된다: `python3 -m http.server 8000 --directory public` → `http://localhost:8000/`.
+- CDN(marked.js·highlight.js·mermaid) 사용으로 인터넷 연결이 필요하다. 포트 39741은 OpenCode 전용과 별개다.
+
+**처리 상태**: ✅ 완료(안내 전용, 코드 변경 없음)
+**완료 일시**: 2026-11-29 01:11:56 UTC
+**관련 로그**: `docs/askLogs/ask-20261129011156.md`
+
+---
+
 ## 2026-11-27 — 강의 가이드 스타일 기준 가이드 수립 및 docs 전면 디자인 리팩토링
 
 사용자 요청:
