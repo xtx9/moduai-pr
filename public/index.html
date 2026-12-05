@@ -6,6 +6,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>모두의 AI (moduai) — 개인 소버린 AI와 지적 다양성 생태계</title>
   <meta name="description" content="모두가 자신만의 AI를 만들고 소유하며, AI를 통해 사고와 추론을 확장하는 분산형 소버린 AI 비전">
+
+  <!-- 웹폰트: Pretendard(본문·헤드라인), Instrument Serif(세리프 이탤릭), Geist Mono(메타·번호) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Geist+Mono:wght@400;500&display=swap">
+
   <link rel="icon" type="image/svg+xml" href="assets/images/symbol.svg">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -16,10 +23,10 @@
         <a href="index.html" class="brand-logo">
           <img src="assets/images/symbol.svg" alt="moduai 심볼" class="brand-symbol">
           <span>moduai</span>
-          <span class="brand-badge">PR Hub</span>
+          <span class="brand-badge">WIKI</span>
         </a>
       </div>
-      
+
       <nav class="platform-nav" aria-label="개발 플랫폼">
         <a href="https://moduai.smartflex.org" class="btn-primary" target="_blank" rel="noopener noreferrer">개발 플랫폼 열기 ↗</a>
       </nav>
@@ -27,51 +34,70 @@
   </header>
 
   <main>
+    <!-- 히어로: 산세리프 헤드라인 + 세리프 이탤릭 시그니처(craft.wiki 방식) -->
     <section class="hero-section">
-      <div class="hero-pill">개인의 AI 주권 · 추론의 확장 · 지적 다양성</div>
+      <p class="hero-kicker">MODUAI — 모두의 AI 위키 · 사업 소개 · 개발 기록</p>
       <h1 class="hero-title">
         AI를 소비하는 사회에서,<br>
         <span class="brand-highlight">모두가 자신의 AI를 만드는 사회로</span>
       </h1>
+      <p class="hero-serif" aria-hidden="true">worth building.</p>
       <p class="hero-desc">
-        모두의 AI(moduai)는 소수의 거대 모델에 지능과 판단이 집중되는 구조를 넘어,<br>
-        개인과 공동체가 자신만의 AI를 만들고 소유하며 함께 발전시키는<br>
+        모두의 AI(moduai)는 소수의 거대 모델에 지능과 판단이 집중되는 구조를 넘어,
+        개인과 공동체가 자신만의 AI를 만들고 소유하며 함께 발전시키는
         분산형 소버린 AI 생태계를 지향합니다.
       </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="docs.html#intro/01-overview">사업·개발 문서 읽기</a>
+        <a class="btn-secondary" href="https://moduai.smartflex.org" target="_blank" rel="noopener noreferrer">개발 플랫폼 열기 ↗</a>
+      </div>
     </section>
 
+    <!-- 문서 영역 타일: 앱 고유색 번호 배지 + 모노 카운트 -->
     <section class="category-section" aria-labelledby="category-title">
       <div class="section-header">
-        <h2 id="category-title">무엇을 살펴보시겠습니까?</h2>
+        <h2 id="category-title">무엇을 살펴볼까요?</h2>
         <p>관심 있는 영역을 선택해 모두의 AI 사업과 개발 기록을 확인하세요.</p>
       </div>
       <div class="category-grid">
-        <a class="category-card" href="docs.html#intro/01-overview">
-          <span class="category-index">01</span>
+        <a class="category-card" href="docs.html#intro/01-overview" style="--app-color:#3156b3">
+          <div class="category-card-top">
+            <span class="category-badge">01</span>
+            <span class="category-count">13편</span>
+          </div>
           <h3>moduai</h3>
           <p>사업 소개와 프로젝트의 방향</p>
           <span class="category-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="category-card" href="docs.html#intro/02-architecture">
-          <span class="category-index">02</span>
+        <a class="category-card" href="docs.html#intro/02-architecture" style="--app-color:#0e7a6f">
+          <div class="category-card-top">
+            <span class="category-badge">02</span>
+            <span class="category-count">1편</span>
+          </div>
           <h3>개발</h3>
           <p>구현 구조와 기술적 접근</p>
           <span class="category-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="category-card" href="docs.html#reference/01-index">
-          <span class="category-index">03</span>
+        <a class="category-card" href="docs.html#reference/01-index" style="--app-color:#b45309">
+          <div class="category-card-top">
+            <span class="category-badge">03</span>
+            <span class="category-count">1편</span>
+          </div>
           <h3>Reference</h3>
           <p>참고 자료와 개발 레퍼런스</p>
           <span class="category-arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="category-card" href="docs.html#history/01-platform-history">
-          <span class="category-index">04</span>
+        <a class="category-card" href="docs.html#history/01-platform-history" style="--app-color:#6d28d9">
+          <div class="category-card-top">
+            <span class="category-badge">04</span>
+            <span class="category-count">1편</span>
+          </div>
           <h3>History</h3>
           <p>플랫폼 구축 과정과 주요 이력</p>
           <span class="category-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
-      <p class="category-note">각 영역의 세부 문서와 구성은 다음 단계에서 정리합니다.</p>
+      <p class="category-note">각 영역의 세부 문서는 좌측 탐색 패널에서 이어서 볼 수 있습니다.</p>
     </section>
 
     <section class="features-section" id="vision">
@@ -118,7 +144,7 @@
       </div>
     </section>
 
-        <section class="features-section">
+    <section class="features-section">
       <div class="section-header">
         <h2>사업 방향</h2>
         <p>개인과 조직이 AI를 직접 구축하고 실제 문제에 활용할 수 있도록 기술과 서비스를 개발하며, 그 경험을 나누는 개방형 생태계를 만들어 갑니다.</p>
@@ -129,7 +155,7 @@
     <section class="features-section">
       <div class="section-header">
         <h2>우리의 지향점</h2>
-        <p>
+        <p class="vision-quote">
           “4천만 명이라면, 4천만 개의 AI가 공존할 수 있지 않을까?”
         </p>
         <p>

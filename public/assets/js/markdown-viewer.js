@@ -151,9 +151,19 @@ class MarkdownViewer {
     this.activeCategoryIndex = categoryIndex;
     this.sidebarContainer.innerHTML = '';
 
+    // 카테고리 제목 + 문서 수 표기(craft.wiki 카테고리 카운트 무드)
     const heading = document.createElement('div');
     heading.className = 'docs-sidebar-heading';
-    heading.textContent = category.title;
+
+    const headingTitle = document.createElement('span');
+    headingTitle.textContent = category.title;
+
+    const headingCount = document.createElement('span');
+    headingCount.className = 'sidebar-count';
+    headingCount.textContent = `${(category.items || []).length}편`;
+
+    heading.appendChild(headingTitle);
+    heading.appendChild(headingCount);
     this.sidebarContainer.appendChild(heading);
 
     const list = document.createElement('ul');

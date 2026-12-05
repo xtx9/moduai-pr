@@ -1,20 +1,20 @@
 # TODO — moduai-pr
 
-> **현행 작업**: 스타일 기준 수립 및 docs.html 전면 디자인 리팩토링 (2026-11-27)
+> **현행 상태**: craft.wiki 무드 그레이 위키 리디자인 완료(2026-12-03), 커밋·푸시는 사용자 지시 대기
 
 ---
 
-## 🎨 **진행 중: 디자인 시스템 가이드 수립 및 강의 뷰어 전면 개편**
+## 완료 — craft.wiki 무드 그레이 위키 리디자인 (2026-12-03)
 
-- [ ] `docs/스타일-가이드.md` (디자인 시스템 규격서: 컬러, 폰트, 여백, 컴포넌트) 작성
-- [ ] `github-markdown-light.css` 표준 베이스 및 라이트 모드 변수 연동
-- [ ] `public/assets/css/docs.css` 및 `style.css` 전면 리팩토링
-  - [ ] 1400px 중앙 정렬 컨테이너 및 일체감 있는 헤더/사이드바/본문/TOC 그리드
-  - [ ] 본문 타이포그래피 완성도 극대화 (헤딩, 리스트 불릿, 표, 인용구)
-  - [ ] 코드 블록 디자인 고도화 (상단 언어 헤더, 복사 버튼 스타일)
-- [ ] `markdown-viewer.js` 기능 보강 (코드 블록 복사 버튼 이벤트, 부드러운 스크롤)
-- [ ] 검증, 커밋 & 푸시, 이력 아카이브
+- [x] `public/assets/css/style.css` — 웜 그레이 라이트 팔레트(다크 없음), Pretendard/Instrument Serif/Geist Mono 타이포 토큰, 히어로·타일·카드 재디자인
+- [x] `public/assets/css/docs.css` — 좌측 탐색 패널(270px) + 1px 선처리 + 본문 타이포(h1/h2 좁은 자간 750~800), 우측 TOC, 코드 블록 정리
+- [x] `public/index.html` — 히어로(세리프 이탤릭 `worth building.` 시그니처), 문서 영역 타일(번호 배지 + 모노 카운트), 웹폰트 로딩
+- [x] `public/docs.html` — 웹폰트 로딩 추가
+- [x] `public/assets/js/markdown-viewer.js` — 사이드바 카테고리 제목에 문서 수 표기(`sidebar-count`)
+- [x] `public/assets/images/symbol.svg` — 심볼 색을 액센트 `#3156B3`에 맞춤
+- [x] 검증: 페이지·자산 HTTP 200, JS 문법, HTML 클래스-CSS 정의 정합성, CSS 중괄호 균형, JSON 문법
+- [ ] 커밋·푸시 → GitHub Pages 배포 확인 (사용자 지시 대기)
 
 ---
 
-> 이전 완료: 2026-11-27 Actions 배포 완료 및 public/CNAME 영구 적용 — `docs/todo.history.md` 참조
+> 이전 완료: 2026-11-27 디자인 시스템 가이드 수립 및 문서 뷰어 전면 개편 — `docs/todo.history.md` 참조

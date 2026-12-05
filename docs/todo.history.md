@@ -91,3 +91,14 @@
 - [x] 추적 파일 시크릿 스캔 — 매칭 0건, `.env` 등 런타임 무시·미추적 확인 — 완료: 2026-11-26
 - [x] 개인 식별/환경 경로 정리 — `.env.example`(이메일 주석 제거), `.clinerules`(절대경로 일반화) — 완료: 2026-11-26
 
+
+## 2026-12-03 — craft.wiki 무드 그레이 위키 리디자인
+
+- [x] `public/assets/css/style.css` — 웜 그레이 라이트 팔레트(다크 없음), Pretendard/Instrument Serif/Geist Mono 타이포 토큰, 히어로·타일·카드 재디자인 — 완료: 2026-12-03
+- [x] `public/assets/css/docs.css` — 좌측 탐색 패널(270px) + 1px 선처리 + 본문 타이포(750~800 좁은 자간) + 우측 TOC 재스타일 — 완료: 2026-12-03
+- [x] `public/index.html` — 세리프 이탤릭 히어로 시그니처, 문서 영역 타일(번호 배지 + 모노 카운트), 웹폰트 — 완료: 2026-12-03
+- [x] `public/docs.html` — 웹폰트 로딩 추가 — 완료: 2026-12-03
+- [x] `public/assets/js/markdown-viewer.js` — 사이드바 카테고리 문서 수 표기 — 완료: 2026-12-03
+- [x] `public/assets/images/symbol.svg` — 심볼 색 `#3156B3` 통일 — 완료: 2026-12-03
+- [x] 검증: HTTP 200 7종, JS 문법 4종, 클래스 정합성, CSS 균형, JSON — 완료: 2026-12-03
+- 비고: 커밋·푸시·Pages 배포는 사용자 지시 대기. 상세: `docs/askLogs/ask-20261203225620.md`, `docs/CHANGELOG/20261203225620-craft-wiki-gray-redesign.md`
